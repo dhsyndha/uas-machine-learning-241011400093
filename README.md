@@ -85,14 +85,6 @@ exploitation, serta pemberian reward pada Q-Learning.
 -   Perbedaan tanda pada loading PCA dapat terjadi karena arah komponen
     utama tidak harus sama.
 
-## File
-
-File yang digunakan dalam pengerjaan: - `tugas_UAS.ipynb` -
-`Kopi_Data.csv` - `Smartphone_Data.csv` - `Maze_Map.csv` - `README.md`
-
-Jalankan notebook dari folder yang sama agar seluruh file CSV dapat
-dibaca menggunakan path relatif.
-
 ## Kesimpulan
 
 K-Means berhasil mengelompokkan pelanggan dan smartphone berdasarkan
