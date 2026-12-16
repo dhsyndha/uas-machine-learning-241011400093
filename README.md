@@ -4,7 +4,7 @@
 
 -   **Nama:** Dhea Aisya Andhini
 -   **NIM:** 241011400093
--   **Kelas:** Reg B / Reg C (pilih salah satu)
+-   **Kelas:** Reg B /~~Reg C~~ (pilih salah satu)
 
 ## Ringkasan Hasil
 
